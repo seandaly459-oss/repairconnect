@@ -1,0 +1,459 @@
+.container {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.5rem 3rem;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.logoutWrap {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.logoutButton {
+  padding: 0.5rem 1.25rem;
+  background: #555;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.logoutButton:hover {
+  filter: brightness(1.05);
+}
+
+.navButton {
+  padding: 0.5rem 1.25rem;
+  background: #555;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+  margin-right: 10px;
+}
+
+.navButton:hover {
+  filter: brightness(1.05);
+}
+
+.stateMessage {
+  text-align: center;
+  color: #444;
+}
+
+.error {
+  text-align: center;
+  color: #b00020;
+  margin-bottom: 1rem;
+}
+
+.summarySection {
+  margin-bottom: 2.5rem;
+}
+
+.summaryHero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.summaryHeroCard {
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: radial-gradient(circle at top right, #2563eb, #0f172a);
+  color: #fff;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.summaryHeroRevenue {
+  background: radial-gradient(circle at top right, #22c55e, #065f46);
+}
+
+.summaryHeroLabel {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.8;
+  margin-bottom: 6px;
+}
+
+.summaryHeroValue {
+  font-size: clamp(1.5rem, 1.1rem + 1vw, 2rem);
+  font-weight: 700;
+}
+
+.platformFeeSection {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.platformFeeDescription {
+  margin: 4px 0 0 0;
+  color: #5f6b7a;
+  font-size: 0.9rem;
+}
+
+.platformFeeControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.platformFeeField {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.platformFeeInput {
+  width: 120px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-size: 1rem;
+}
+
+.platformFeeInput:disabled {
+  background: #f3f4f6;
+  cursor: not-allowed;
+}
+
+.platformFeeSuffix {
+  font-weight: 600;
+  color: #475569;
+}
+
+.platformFeeButton {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.platformFeeButton:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.platformFeeButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.platformFeeMeta {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.platformFeeError {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 0.9rem;
+}
+
+.platformFeeSuccess {
+  margin: 0;
+  color: #15803d;
+  font-size: 0.9rem;
+}
+
+.summaryGrid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.summaryCard {
+  background: #f5f5f5;
+  padding: 12px 14px;
+  border-radius: 8px;
+  text-transform: capitalize;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.summaryLabel {
+  font-size: 12px;
+  color: #666;
+}
+
+.summaryValue {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.usersSection {
+  margin-bottom: 2rem;
+}
+
+.sectionTitle {
+  margin-bottom: 10px;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tableHeadRow {
+  background: #fafafa;
+  text-align: left;
+}
+
+.tableHeader {
+  padding: 10px 12px;
+  border-bottom: 1px solid #ddd;
+  font-weight: 600;
+}
+
+.tableCell {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+  word-break: normal;
+}
+
+.statusCell {
+  text-transform: capitalize;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.statusActive {
+  color: #388e3c;
+}
+
+.statusSuspended {
+  color: #ff9800;
+}
+
+.statusBanned {
+  color: #d32f2f;
+}
+
+.idCell {
+  width: 60px;
+  white-space: nowrap;
+}
+
+.nameCell {
+  min-width: 120px;
+}
+
+.emailCell {
+  min-width: 180px;
+  word-break: break-word;
+}
+
+.roleCell {
+  min-width: 110px;
+  white-space: nowrap;
+}
+
+.titleCell {
+  max-width: 120px;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  line-height: 1.4;
+}
+
+.descriptionCell {
+  max-width: 250px;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  line-height: 1.4;
+}
+
+.suspendedCell {
+  min-width: 120px;
+  white-space: nowrap;
+}
+
+.actionCell {
+  min-width: 0;
+}
+
+.actionGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.actionButton {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #fff;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+  flex: 1 1 110px;
+}
+
+.actionButton:hover {
+  filter: brightness(1.05);
+}
+
+.suspendButton {
+  background: #ff9800;
+}
+
+.banButton {
+  background: #9c27b0;
+}
+
+.activateButton {
+  background: #388e3c;
+}
+
+.deleteButton {
+  background: #d32f2f;
+}
+
+.approveButton {
+  background: #388e3c;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 9999;
+}
+
+.modalOverlayVisible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modalContent {
+  background: #fff;
+  padding: 24px 28px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: scale(0.9);
+  transition: transform 0.25s ease;
+}
+
+.modalContentVisible {
+  transform: scale(1);
+}
+
+.modalTitle {
+  margin-bottom: 12px;
+  color: var(--modal-accent, #555);
+}
+
+.modalMessage {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.modalDuration {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.modalDurationLabel {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+.modalDurationSelect {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.modalButton {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.modalConfirm {
+  background: var(--modal-accent, #555);
+  color: #fff;
+}
+
+.modalCancel {
+  background: #ccc;
+  color: #333;
+}
+
+.modalButton:hover {
+  filter: brightness(1.05);
+}
+
+@media (max-width: 768px) {
+  .table {
+    font-size: 14px;
+  }
+
+  .nameCell {
+    min-width: 100px;
+  }
+
+  .emailCell {
+    min-width: 160px;
+  }
+
+  .actionGroup {
+    gap: 8px;
+  }
+
+  .actionButton {
+    flex: 1 1 100px;
+  }
+}

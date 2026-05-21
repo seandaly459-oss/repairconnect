@@ -1,6 +1,17 @@
 # RepairConnect
 
-A full-stack web application that connects customers who need repair services with vetted service providers. Customers submit service requests, providers browse and claim jobs, and payments are handled through Stripe.
+A full-stack web application that connects customers who need repair services with vetted service providers. Customers submit service requests, providers browse and claim jobs, and payments are handled through Stripe. Built by a 4-person team at Rowan University for the Software Engineering capstone course.
+
+## My Contributions
+
+I owned the **customer-facing dashboard and experience** on this project, including:
+
+- **Customer dashboard UI** — Built the React pages and components customers use to submit service requests, view active and past jobs, and pay invoices
+- **Service request submission flow** — Implemented the form for creating requests (title, category, description, preferred date, media uploads) and wired it to the backend API
+- **Job tracking views** — Built the customer-side views for tracking job lifecycle status (pending → taken → ongoing → done → closed)
+- **Invoice and payment UI** — Built the customer-side invoice list and integrated the Stripe Checkout redirect flow on the frontend
+
+Collaborated with teammates on overall app architecture and reviewed pull requests across the codebase.
 
 ## Tech Stack
 
@@ -27,8 +38,6 @@ A full-stack web application that connects customers who need repair services wi
 - **Admin panel** — Manage users (approve, suspend, ban, activate), view all service requests, and configure the platform fee
 
 ## Project Structure
-
-```
 repairconnect-main/
 ├── repairconnect-backend/
 │   ├── server.js               # Entry point — mounts routes and middleware
@@ -50,12 +59,11 @@ repairconnect-main/
 │   └── scripts/
 │       └── list_invoices.js
 └── repairconnect-frontend/
-    └── src/
-        ├── pages/              # Page components per role (admin, provider, customer)
-        ├── components/         # Shared UI components
-        ├── services/           # API call functions
-        └── utils/              # Helpers and utilities
-```
+└── src/
+├── pages/              # Page components per role (admin, provider, customer)
+├── components/         # Shared UI components
+├── services/           # API call functions
+└── utils/              # Helpers and utilities
 
 ## Setup
 
@@ -67,13 +75,13 @@ repairconnect-main/
 ### Backend
 
 1. Install dependencies:
-   ```bash
+```bash
    cd repairconnect-backend
    npm install
-   ```
+```
 
 2. Create a `.env` file based on the required variables:
-   ```env
+```env
    DATABASE_URL=postgresql://user:password@localhost:5432/repairconnect
    JWT_SECRET=your_jwt_secret_here
    ADMIN_EMAIL=admin@example.com
@@ -95,17 +103,17 @@ repairconnect-main/
    # Optional: enable debug pay endpoint for local development (no real Stripe)
    INVOICE_DEBUG_ENABLED=true
    INVOICE_DEBUG_SECRET=optional_secret
-   ```
+```
 
 3. Initialize the database schema:
-   ```bash
+```bash
    psql $DATABASE_URL -f init.sql
-   ```
+```
 
 4. Seed demo data (optional but recommended):
-   ```bash
+```bash
    npm run seed
-   ```
+```
    This creates three demo accounts and realistic sample data so the app looks fully functional out of the box:
 
    | Email | Password | Role |
@@ -117,23 +125,23 @@ repairconnect-main/
    The seed script is idempotent — running it more than once will not duplicate data.
 
 5. Start the backend:
-   ```bash
+```bash
    npm run dev   # development (auto-reload)
    npm start     # production
-   ```
+```
 
 ### Frontend
 
 1. Install dependencies:
-   ```bash
+```bash
    cd repairconnect-frontend
    npm install
-   ```
+```
 
 2. Start the development server:
-   ```bash
+```bash
    npm start
-   ```
+```
 
    The frontend runs on `http://localhost:3000` and proxies API requests to the backend at `http://localhost:8081`.
 
